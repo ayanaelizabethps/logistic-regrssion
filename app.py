@@ -5,7 +5,7 @@ import numpy as np
 app = Flask(__name__)
 
 # Load the trained model once at startup
-with open(r'C:\Users\ayana\OneDrive\Desktop\Ayana_logistic\m l prgrm\logistic regrssion\model.pkl','rb') as file:
+with open('model.pkl','rb') as file:
     model = pickle.load(file)
 
 @app.route('/')
